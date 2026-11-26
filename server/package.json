@@ -1,0 +1,21 @@
+{
+  "name": "adaptive-ai-trip-planner-server",
+  "version": "2.0.0",
+  "description": "Adaptive AI Trip Planner - backend (real places, live weather, adaptive re-planning)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test/e2e.test.js && node test/capstone-validation.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "uuid": "^9.0.1"
+  },
+  "optionalDependencies": {
+    "mongoose": "^8.5.0"
+  }
+}

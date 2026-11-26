@@ -1,0 +1,12 @@
+{
+  "name": "adaptive-ai-trip-planner",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Adaptive AI Trip Planner - real places, live map, weather-aware adaptive re-planning",
+  "scripts": {
+    "setup": "cd server && npm install && cd ../client && npm install",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "test": "cd server && npm test"
+  }
+}
